@@ -1,7 +1,13 @@
-# java :quelque souci avec la comprehension des exos mais plutot une bonne avancer .
+# java 
 
-# html/css :meilleur comprehention dans l ensemble .
+:quelque souci avec la comprehension des exos mais plutot une bonne avancer .
 
-# js :beaucoup d'inconprehension et de dificulter.
+# html/css 
+
+:meilleur comprehention dans l ensemble .
+
+# js 
+
+:beaucoup d'inconprehension et de dificulter.
 
 
